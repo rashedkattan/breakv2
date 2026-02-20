@@ -1,0 +1,46 @@
+* Host localhost:3000 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:3000...
+* Established connection to localhost (::1 port 3000) from ::1 port 61047 
+* using HTTP/1.x
+> GET /api/breaks/queue HTTP/1.1
+> Host: localhost:3000
+> User-Agent: curl/8.16.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Vary: Origin
+< Content-Type: text/html
+< Cache-Control: no-cache
+< Etag: W/"242-rSSXtqq6w64ufUuzW3wNgWs9W4g"
+< Date: Sat, 24 Jan 2026 19:42:29 GMT
+< Connection: keep-alive
+< Keep-Alive: timeout=5
+< Content-Length: 578
+< 
+{ [578 bytes data]
+100   578  100   578    0     0   122k      0 --:--:-- --:--:-- --:--:--  141k
+* Connection #0 to host localhost:3000 left intact
+<!doctype html>
+<html lang="en">
+  <head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detroit Axle Break Queue</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
